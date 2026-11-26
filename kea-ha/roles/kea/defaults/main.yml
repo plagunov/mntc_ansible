@@ -12,7 +12,7 @@ kea_ctrl_agent_port: 8000
 
 kea_domain: mntc.local
 kea_dns_servers:
-  - 192.168.80.20
+  - 192.168.83.52
   - 192.168.83.53
 
 kea_ha_mode: hot-standby
