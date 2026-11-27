@@ -68,7 +68,7 @@ kea_pool5_end: 192.168.130.254
 kea_gateway_5: 192.168.130.1
 kea_dns_servers_5:
   - 192.168.120.10
-  - 192.168.80.20
+  - 192.168.83.52
 kea_subnet4_6: 192.168.110.0/24
 kea_pool6_name: pool-110
 kea_pool6_start: 192.168.110.100
@@ -76,7 +76,7 @@ kea_pool6_end: 192.168.110.254
 kea_gateway_6: 192.168.110.1
 kea_dns_servers_6:
   - 192.168.120.10
-  - 192.168.80.20
+  - 192.168.83.52
 kea_subnet4_7: 192.168.70.0/24
 kea_pool7_name: pool-70
 kea_pool7_start: 192.168.70.81
